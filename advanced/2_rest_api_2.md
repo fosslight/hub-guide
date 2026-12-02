@@ -234,6 +234,33 @@ Swagger UI 사용 시 Token 입력은 인증을 편리하게 하기 위해 제�
             </td>
         </tr>
         <tr style="background-color: white;">
+            <td><span class="highlight">POST /api/v2/projects/{id}</span></td>
+            <td style="text-align: center;"><span class="highlight">JSON</span></td>
+            <td>
+                Project의 기본정보를 수정합니다.<br><br>
+                <ul class="description-list">
+                    <li><strong class="highlight-black"><span style="color: red;">(required)</span> id</strong>: 대상 project ID</li>
+                    <li><strong class="highlight-black">additionalInformation</strong>: 프로젝트의 추가 정보</li>
+                    <li><strong class="highlight-black">distributionSite</strong>: 배포 사이트 선택 (/api/v2/codes 값으로 입력)</li>
+                    <li><strong class="highlight-black">distributionType</strong>: 배포 타입 선택 (/api/v2/codes 값으로 입력)</li>
+                    <li><strong class="highlight-black">networkServerType</strong>: 네트워크 서버 여부 선택 (Y: YES, N: NO)</li>
+                    <li><strong class="highlight-black">noticeType</strong>: 고지문 타입 선택 (/api/v2/codes 값으로 입력)</li>
+                    <li><strong class="highlight-black">noticeTypeEtc</strong>: Platform-generate인 경우 타입 선택 (/api/v2/codes 값으로 입력)</li>
+                    <li><strong class="highlight-black">osType</strong>: OS 타입 선택 (/api/v2/codes 값으로 입력)</li>
+                    <li><strong class="highlight-black">osTypeEtc</strong>: 추가적인 OS 타입 정보</li>
+                    <li><strong class="highlight-black">priority</strong>: 프로젝트의 긴급 여부에 따라 우선순위 선택 (/api/v2/codes 값으로 입력)</li>
+                    <li><strong class="highlight-black">prjName</strong>: 프로젝트 이름</li>
+                    <li><strong class="highlight-black">prjVersion</strong>: 프로젝트 버전</li>
+                    <li><strong class="highlight-black">userComment</strong>: 유저 커맨트</li>
+                </ul>
+                <p><strong>※ 참고</strong></p>
+                <ul class="description-list">
+                    <li><strong class="highlight-black">별도 API로 처리되는 항목</strong>: Model Information(updateModelList API), Edit Permission(addPrjEditor API), Security Person / Security Mail(Security 관련 API)</li>
+                    <li><strong class="highlight-black">응답 안내</strong>: 변경 대상이 없거나 상태 변화가 없는 경우(no-change), history/comment/mail 내용은 변경되지 않음</li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="background-color: white;">
             <td><span class="highlight">GET /api/v2/projects/models</span></td>
             <td style="text-align: center;">><span class="highlight">JSON</span></td>
             <td>
