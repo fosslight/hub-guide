@@ -111,6 +111,7 @@ Project에 대한 기본 정보를 입력하는 페이지입니다.
                     <li><strong>In-house only</strong>: 사내용 Software로 배포가 예정되지 않은 경우</li>
                     <li><strong>Self-Check</strong>: 배포 목적이 아닌 내부 검토 및 사전 점검하는 경우</li>
                     <li><strong>Contribution</strong>: Open Source 공개 및 기여시 선택</li>
+                    <li><strong>Security</strong>: 보안취약점 관리 목적인 경우</li>
                 </ul>
             </td>
         </tr>
